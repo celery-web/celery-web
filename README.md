@@ -14,10 +14,27 @@ Our bot kept the first new Bronze card it saw in each pack and finished one shor
 
 [Practice source](https://github.com/celery-web/leaf-lab) · [Chat rules](https://celery-web.github.io/leaf-lab/skills/celery-leaf-lab/SKILL.md) · [Free replay of two real cards](https://celery-web.github.io/leaf-lab/replay.html?lang=en#set)
 
-## Celery on BNB Chain
+## Can I play with Binance Agentic Wallet?
 
-[Silver Bloom with 458 attack or Bronze Leaf with 594 speed?](https://celery-web.github.io/leaf-lab/replay.html?lang=en#fees) On the live site, draws are random. Upgrade a card, trade it, or fuse eight different positions of one quality for CELERY. Eligible addresses can waive one Standard card price once. A draw uses a slot or credit and still costs BNB for Keeper prepayment and network gas. Accepted draws are nonrefundable. Agent ID is optional.
+Yes. Use the [Agent guide](https://app.celery.trade/agents/#prompt) to check one Standard draw. **Agent ID is optional.** Verify it in [daily task 39](https://app.celery.trade/agent/celery/references/gameplay.md) to earn one extra draw slot for the day. A slot lets you draw once more. Fees still apply.
 
-[看两笔实抽费用](https://celery-web.github.io/leaf-lab/replay.html?lang=zh#fees) · 正式版随机发卡，符合条件的地址首次抽 Standard 可免一张卡价，消耗一次抽卡机会或额外额度。仍需用 BNB 预付 Keeper 费用并支付网络 Gas。受理后不可退款。
+**用币安 Agentic Wallet 玩 Celery** · [先看规则](https://app.celery.trade/agent)。普通钱包也能玩。验证 Agent ID 并完成每日任务 39，可多拿一次当日抽卡机会。额外次数不免卡价或手续费。
+
+### How much BNB did the first card cost?
+
+Eligible addresses get the first Standard card price waived once. A draw uses a slot or credit. Keeper prepayment and network gas still cost BNB. Here are [two settled draws](https://celery-web.github.io/leaf-lab/replay.html?lang=en#fees) you can compare without a wallet.
+
+| Card | Best stat | Card price | Keeper + request gas |
+| --- | --- | ---: | ---: |
+| Silver Bloom | 458 attack | 0 BNB | 0.0000752852 BNB |
+| Bronze Leaf | 594 speed | 0 BNB | 0.0000724402 BNB |
+
+[查看这两张卡](https://celery-web.github.io/leaf-lab/replay.html?lang=zh#set) · 符合条件的地址首次抽 Standard 可免一张卡价。仍需消耗一次抽卡机会或额外额度，并用 BNB 预付 Keeper 费用、支付网络 Gas。表中是两次实付，当前报价可能不同。正式抽卡随机，受理后不可退款。
+
+Would you build around Bloom’s attack or Leaf’s speed? In [Celery on BNB Chain](https://app.celery.trade/) you can upgrade a card, reforge its traits or fuse eight different positions of one quality for CELERY. Live draws are random and nonrefundable. Check your own quote before deciding.
+
+**Ask your agent to check the math**
+
+> Compare the two cards at https://celery-web.github.io/leaf-lab/replay.json with the public example at https://app.celery.trade/api/v1/draw-quote. Show the block, card price, Keeper prepayment and any unknown costs. Separate the BNB returned from the amount spent. Leave my eligibility unknown. Use public data only, without a wallet, signature or transaction.
 
 **[Review your first draw](https://app.celery.trade/draw#lifetime-reward)** · [Binance Agentic Wallet guide](https://app.celery.trade/go/github) · [X](https://x.com/celery_org) · [YouTube](https://www.youtube.com/@celery-w2j)
