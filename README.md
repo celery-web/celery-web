@@ -14,15 +14,27 @@ Our bot kept the first new Bronze card it saw in each pack and finished one shor
 
 [Practice source](https://github.com/celery-web/leaf-lab) · [Chat rules](https://celery-web.github.io/leaf-lab/skills/celery-leaf-lab/SKILL.md) · [Free replay of two real cards](https://celery-web.github.io/leaf-lab/replay.html?lang=en#set)
 
+## One spot left in your album?
+
+Try [the card odds calculator](https://app.celery.trade/guides/draw-odds) without a wallet. If a single random draw has a 60% chance of Bronze, what are the odds of a Bronze Core? Enter 60 and one card, then compare with five. The 14 practice packs have a fixed order.
+
+**[Check your first Standard draw](https://app.celery.trade/draw)** · [Read the steps](https://app.celery.trade/guides/first-draw) · [Find the eight parts for fusion](https://app.celery.trade/guides/card-fusion)
+
+Eligible addresses can waive the first Standard card price once. This uses a slot or credit. Settlement and gas cost BNB. Live draws are random and nonrefundable once accepted.
+
+Select **Check my quote → Watch an address** for a read-only estimate. The site stores the public address in your browser and sends it to its RPC provider. To skip sharing an address, use the [public example](https://app.celery.trade/guides/ai-agent). It cannot confirm your eligibility.
+
+符合条件的地址可免一次首张 Standard 卡价，仍要消耗一次额度并用 BNB 支付 Keeper 预付和网络 Gas。结果随机，受理后不退款。[官网只读查价](https://app.celery.trade/draw)可选 Check my quote → Watch an address。公开地址会保存在浏览器并发送给 RPC 服务商。[免填地址看示例](https://app.celery.trade/guides/ai-agent)。
+
 ## Can I play with Binance Agentic Wallet?
 
-Yes. Use the [Agent guide](https://app.celery.trade/agents/#prompt) to check one Standard draw. **Agent ID is optional.** Verify it in [daily task 39](https://app.celery.trade/agent/celery/references/gameplay.md) to earn one extra draw slot for the day. A slot lets you draw once more. Fees still apply.
+Yes. Start with the [Binance Agentic Wallet checklist](https://app.celery.trade/guides/binance-agentic-wallet) and [ask your agent for a read-only quote](https://app.celery.trade/guides/ai-agent). **Agent ID is optional.** Verify it in [daily task 39](https://app.celery.trade/agent/celery/references/gameplay.md) to earn one extra draw slot for the day. A slot lets you draw once more. Fees still apply.
 
 **用币安 Agentic Wallet 玩 Celery** · [先看规则](https://app.celery.trade/agent)。普通钱包也能玩。验证 Agent ID 并完成每日任务 39，可多拿一次当日抽卡机会。额外次数不免卡价或手续费。
 
 ### How much BNB did the first card cost?
 
-Eligible addresses get the first Standard card price waived once. A draw uses a slot or credit. Keeper prepayment and network gas still cost BNB. Here are [two settled draws](https://celery-web.github.io/leaf-lab/replay.html?lang=en#fees) you can compare without a wallet.
+Here are [two settled draws](https://celery-web.github.io/leaf-lab/replay.html?lang=en#fees) you can compare without a wallet.
 
 | Card | Best stat | Card price | Keeper + request gas |
 | --- | --- | ---: | ---: |
@@ -37,4 +49,4 @@ Would you build around Bloom’s attack or Leaf’s speed? In [Celery on BNB Cha
 
 > Compare the two cards at https://celery-web.github.io/leaf-lab/replay.json with the public example at https://app.celery.trade/api/v1/draw-quote. Show the block, card price, Keeper prepayment and any unknown costs. Separate the BNB returned from the amount spent. Leave my eligibility unknown. Use public data only, without a wallet, signature or transaction.
 
-**[Review your first draw](https://app.celery.trade/draw#lifetime-reward)** · [Binance Agentic Wallet guide](https://app.celery.trade/go/github) · [X](https://x.com/celery_org) · [YouTube](https://www.youtube.com/@celery-w2j)
+**[Review your first draw](https://app.celery.trade/draw#lifetime-reward)** · [Agent guide](https://app.celery.trade/go/github) · [X](https://x.com/celery_org) · [YouTube](https://www.youtube.com/@celery-w2j)
