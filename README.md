@@ -1,4 +1,14 @@
-# Celery · Can you beat 7/8?
+# Celery · Pixel cards on BNB Chain
+
+**[Check your first Standard draw](https://app.celery.trade/draw#lifetime-reward)** · [Compare two real cards and their costs](https://celery-web.github.io/leaf-lab/replay.html?lang=en#fees)
+
+Our sample draw produced a Bronze Leaf with 594 speed. Would you grow it or chase the other seven Bronze parts for fusion? For eligible wallets, the first single Standard draw has no card price. Each draw uses a slot or credit and costs BNB for the Keeper prepayment and gas. Cards are random. Settlement can fail and accepted requests are nonrefundable.
+
+**[Claim 100 Celery XP on Guild](https://guild.xyz/celery/quests/828b67b2-4bc0-47ac-9d48-529c88a0048d)** after one settled draw. Already have one? Use the same wallet. No repeat draw required. XP has no cash value.
+
+[首抽前先查价](https://app.celery.trade/draw#lifetime-reward) · 符合条件的钱包首次单抽 Standard 免一张卡价，消耗一次额度，仍需用 BNB 预付结算费并支付网络 Gas。抽卡随机，受理后不可退款，结算可能失败。已结算过一次可直接参加上方 Guild 任务，积分无现金价值。
+
+## Free practice · Can you beat 7/8?
 
 **[Play 14 packs for free](https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=en#picks=AAAAAABBACAAAA)** · **[中文试玩](https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=zh#picks=AAAAAABBACAAAA)** · [日本語で遊ぶ](https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=ja#picks=AAAAAABBACAAAA)
 
