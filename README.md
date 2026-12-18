@@ -1,6 +1,8 @@
-# Celery · Pixel cards on BNB Chain
+# [Celery Trade](https://celery.trade/) · Pixel cards on BNB Chain
 
-**[Check your first Standard draw](https://app.celery.trade/draw#lifetime-reward)** · [Compare two real cards and their costs](https://celery-web.github.io/leaf-lab/replay.html?lang=en#fees)
+**[Preview a draw](https://app.celery.trade/draw#lifetime-reward)** · [Meet Bloom and Leaf](https://celery.trade/#cards) · [Get the prompt for your AI agent](https://celery.trade/#agents)
+
+Choose **Review 1 Standard card** under **Lifetime offer** to see the Keeper fee without a wallet. Network gas is extra.
 
 Our sample draw produced a Bronze Leaf with 594 speed. Would you grow it or chase the other seven Bronze parts for fusion? For eligible wallets, the first single Standard draw has no card price. Each draw uses a slot or credit and costs BNB for the Keeper prepayment and gas. Cards are random. Settlement can fail and accepted requests are nonrefundable.
 
@@ -53,7 +55,7 @@ Here are [two settled draws](https://celery-web.github.io/leaf-lab/replay.html?l
 
 [查看这两张卡](https://celery-web.github.io/leaf-lab/replay.html?lang=zh#set) · 符合条件的地址首次抽 Standard 可免一张卡价。仍需消耗一次抽卡机会或额外额度，并用 BNB 预付 Keeper 费用、支付网络 Gas。表中是两次实付，当前报价可能不同。正式抽卡随机，受理后不可退款。
 
-Would you build around Bloom’s attack or Leaf’s speed? In [Celery on BNB Chain](https://app.celery.trade/) you can upgrade a card, reforge its traits or fuse eight different positions of one quality for CELERY. Live draws are random and nonrefundable. Check your own quote before deciding.
+Would you build around Bloom’s attack or Leaf’s speed? In [Celery on BNB Chain](https://celery.trade/#how) you can upgrade a card, reforge its traits or fuse eight different positions of one quality for CELERY. Live draws are random and nonrefundable. Check your own quote before deciding.
 
 **Ask your agent to check the math**
 
